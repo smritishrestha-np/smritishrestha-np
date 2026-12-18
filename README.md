@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Smriti Shrestha 👋
 
-<!--
-**smritishrestha-np/smritishrestha-np** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year BSc (Hons) Computing student at The British College, Nepal.
 
-Here are some ideas to get you started:
+## About me
+I'm developing a foundation in programming and software development, and I'm seeking an internship opportunity following my first year.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently learning
+- Python
+- Git and GitHub
+
+## Tools I use
+- Python
+- Git and GitHub
+- VS Code
+- Jupyter Notebook
+
+## What I'm working on
+- A programming portfolio for my Computer Programming module
+
+ ## Goals
+- Create a solid, well-structured GitHub portfolio
+- Obtain hands-on experience by completing an internship
+- Continue developing my Python and problem-solving abilities
